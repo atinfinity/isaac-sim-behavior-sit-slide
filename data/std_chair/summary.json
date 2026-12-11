@@ -1,0 +1,95 @@
+{
+  "status": "sat",
+  "frames": 563,
+  "fps": 60.0,
+  "sit_issued_frame": 204,
+  "seated_frame": 382,
+  "bake_ok": true,
+  "args": {
+    "out": "out/std_chair",
+    "up": "Z",
+    "seat_yaw": 0.0,
+    "spawn": "-3.0,1.5",
+    "approach": "move_to",
+    "hips": "local",
+    "hips_height": 0.43,
+    "hips_forward": 0.0,
+    "seat_asset": "/Isaac/Environments/Office/Props/SM_Chair.usd",
+    "fps": 60.0,
+    "seconds": 40.0,
+    "after_sit": 3.0,
+    "record": null,
+    "camera": "overview",
+    "feet": true
+  },
+  "seat_facing_deg": 0.0,
+  "sit_hips_world_m": [
+    0.0,
+    0.0,
+    0.43
+  ],
+  "diag": {
+    "get_world_rotation_type": "Float4",
+    "get_world_rotation_first": "(0.707107,0.000367538,0.000367542,0.707107)",
+    "get_facing_direction_first": "(0.00103956,-0.999999,8.94097e-08)"
+  },
+  "seat_asset": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Environments/Office/Props/SM_Chair.usd",
+  "seat_asset_bbox_m": [
+    [
+      -0.3398867340411229,
+      -0.2996345071576272,
+      6.26971145349268e-07
+    ],
+    [
+      0.260205129529421,
+      0.2996344880841413,
+      0.8772276873016125
+    ]
+  ],
+  "hips_joint_index": 1,
+  "versions": {
+    "omni.usd.metrics.assembler": "omni.usd.metrics.assembler-110.1.2",
+    "omni.usd.metrics.assembler.physics": "omni.usd.metrics.assembler.physics-110.3.2",
+    "omni.anim.navigation.core": "omni.anim.navigation.core-110.3.0",
+    "omni.anim.graph.core": "omni.anim.graph.core-110.3.0",
+    "omni.anim.behavior.core": "omni.anim.behavior.core-110.3.5",
+    "isaacsim": null
+  },
+  "metric": "lateral speed across the body facing, centred moving average over 0.2 s, > 0.25 m/s",
+  "root_sit_slide_ranges": [
+    {
+      "start": 204,
+      "end": 209,
+      "frames": 6,
+      "frames_after_sit": [
+        0,
+        5
+      ],
+      "lateral_move_across_seat_m": -0.029,
+      "lateral_move_across_body_m": -0.062,
+      "max_lat_speed_m_s": 0.564,
+      "yaw_change_deg": 2.2
+    }
+  ],
+  "root_sit_max_lat_seat_step_m": 0.0148,
+  "hips_sit_slide_ranges": [
+    {
+      "start": 204,
+      "end": 209,
+      "frames": 6,
+      "frames_after_sit": [
+        0,
+        5
+      ],
+      "lateral_move_across_seat_m": -0.0267,
+      "lateral_move_across_body_m": -0.0622,
+      "max_lat_speed_m_s": 0.566,
+      "yaw_change_deg": 2.2
+    }
+  ],
+  "hips_sit_max_lat_seat_step_m": 0.0146,
+  "root_drift_after_seated_m": 0.0,
+  "hips_drift_after_seated_m": 0.0,
+  "root_final_offset_from_sit_hips_m": 0.0008,
+  "max_yaw_quat_vs_facing_deg": 0.0
+}

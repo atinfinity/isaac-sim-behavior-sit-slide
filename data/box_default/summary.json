@@ -1,0 +1,108 @@
+{
+  "status": "sat",
+  "frames": 537,
+  "fps": 60.0,
+  "sit_issued_frame": 191,
+  "seated_frame": 356,
+  "bake_ok": true,
+  "args": {
+    "out": "out/default_feet",
+    "up": "Z",
+    "seat_yaw": 0.0,
+    "spawn": "-3.0,1.5",
+    "approach": "move_to",
+    "hips": "local",
+    "hips_height": 0.45,
+    "hips_forward": 0.0,
+    "seat_asset": null,
+    "fps": 60.0,
+    "seconds": 40.0,
+    "after_sit": 3.0,
+    "record": null,
+    "camera": "overview",
+    "feet": true
+  },
+  "seat_facing_deg": 0.0,
+  "sit_hips_world_m": [
+    0.0,
+    0.0,
+    0.45
+  ],
+  "diag": {
+    "get_world_rotation_type": "Float4",
+    "get_world_rotation_first": "(0.707107,0.00036634,0.000366344,0.707107)",
+    "get_facing_direction_first": "(0.00103617,-0.999999,8.94097e-08)"
+  },
+  "hips_joint_index": 1,
+  "versions": {
+    "omni.usd.metrics.assembler": "omni.usd.metrics.assembler-110.1.2",
+    "omni.usd.metrics.assembler.physics": "omni.usd.metrics.assembler.physics-110.3.2",
+    "omni.anim.navigation.core": "omni.anim.navigation.core-110.3.0",
+    "omni.anim.graph.core": "omni.anim.graph.core-110.3.0",
+    "omni.anim.behavior.core": "omni.anim.behavior.core-110.3.5",
+    "isaacsim": null
+  },
+  "metric": "lateral speed across the body facing, centred moving average over 0.2 s, > 0.25 m/s",
+  "root_sit_slide_ranges": [
+    {
+      "start": 213,
+      "end": 216,
+      "frames": 4,
+      "frames_after_sit": [
+        22,
+        25
+      ],
+      "lateral_move_across_seat_m": -0.0119,
+      "lateral_move_across_body_m": -0.0196,
+      "max_lat_speed_m_s": 0.328,
+      "yaw_change_deg": -9.5
+    },
+    {
+      "start": 239,
+      "end": 251,
+      "frames": 13,
+      "frames_after_sit": [
+        48,
+        60
+      ],
+      "lateral_move_across_seat_m": -0.0338,
+      "lateral_move_across_body_m": -0.108,
+      "max_lat_speed_m_s": 0.493,
+      "yaw_change_deg": 30.1
+    }
+  ],
+  "root_sit_max_lat_seat_step_m": 0.0303,
+  "hips_sit_slide_ranges": [
+    {
+      "start": 213,
+      "end": 216,
+      "frames": 4,
+      "frames_after_sit": [
+        22,
+        25
+      ],
+      "lateral_move_across_seat_m": -0.013,
+      "lateral_move_across_body_m": -0.0194,
+      "max_lat_speed_m_s": 0.319,
+      "yaw_change_deg": -9.5
+    },
+    {
+      "start": 239,
+      "end": 251,
+      "frames": 13,
+      "frames_after_sit": [
+        48,
+        60
+      ],
+      "lateral_move_across_seat_m": -0.0338,
+      "lateral_move_across_body_m": -0.108,
+      "max_lat_speed_m_s": 0.493,
+      "yaw_change_deg": 30.1
+    }
+  ],
+  "hips_sit_max_lat_seat_step_m": 0.0303,
+  "root_drift_after_seated_m": 0.0909,
+  "hips_drift_after_seated_m": 0.0909,
+  "root_final_offset_from_sit_hips_m": 0.0011,
+  "max_yaw_quat_vs_facing_deg": 0.0
+}
